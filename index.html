@@ -1,1 +1,190 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yetem Beauty Salon | 22 የአብ ህንፃ</title>
+<style>
+:root {
+  --burgundy: #681b35;
+  --cream: #f8f0e7;
+  --gold: #c9a66b;
+  --dark: #24151b;
+}
+* { box-sizing: border-box; scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background: var(--cream);
+  color: var(--dark);
+}
+header {
+  background: var(--burgundy);
+  color: var(--cream);
+  padding: 22px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.brand { font-size: 23px; font-weight: bold; }
+nav { display: flex; gap: 18px; flex-wrap: wrap; }
+nav a { color: white; text-decoration: none; font-size: 14px; }
+.hero {
+  min-height: 520px;
+  padding: 90px 8%;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(120deg,#35101f,#7d2947,#c39a83);
+  color: white;
+}
+.hero-content { max-width: 650px; }
+.eyebrow { color: #e8c99a; letter-spacing: 4px; }
+h1 { font-size: clamp(42px,8vw,76px); margin: 20px 0; }
+.hero p { font-size: 19px; line-height: 1.7; }
+.btn {
+  display: inline-block;
+  background: var(--gold);
+  color: #25151a;
+  padding: 15px 25px;
+  margin-top: 18px;
+  text-decoration: none;
+  border-radius: 3px;
+  font-weight: bold;
+}
+section { padding: 75px 8%; }
+h2 { color: var(--burgundy); font-size: 36px; }
+.about { text-align: center; max-width: 850px; margin: auto; }
+.about p { font-size: 18px; line-height: 1.9; }
+.treatments { background: #eee0d5; text-align: center; }
+.service {
+  background: white;
+  padding: 25px;
+  margin: 15px auto;
+  max-width: 650px;
+  border-left: 4px solid var(--gold);
+}
+.contact { background: var(--burgundy); color: white; }
+.contact h2 { color: #e8c99a; }
+.contact a { color: #f5d5a2; }
+form { max-width: 550px; }
+input, textarea {
+  width: 100%;
+  padding: 14px;
+  margin: 9px 0;
+  border: 1px solid #d9c3b5;
+  font: inherit;
+}
+button {
+  background: var(--gold);
+  color: #25151a;
+  border: 0;
+  padding: 15px 25px;
+  font-weight: bold;
+  cursor: pointer;
+}
+footer {
+  background: #24151b;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">Yetem Beauty Salon</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#treatments">Treatments</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <p class="eyebrow">BEAUTY • ELEGANCE • CONFIDENCE</p>
+    <h1>Discover Your Beauty</h1>
+    <p>Welcome to Yetem Beauty Salon. Experience beauty, care and elegance in a relaxing atmosphere.</p>
+    <a class="btn" href="#contact">BOOK YOUR VISIT</a>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <p class="eyebrow">WELCOME TO YETEM</p>
+  <h2>About Our Salon</h2>
+  <p>
+    Yetem Beauty Salon is dedicated to helping you look and feel beautiful.
+    Visit us for professional beauty care and a welcoming experience.
+  </p>
+  <p><strong>22 የአብ ህንፃ</strong></p>
+</section>
+
+<section id="treatments" class="treatments">
+  <p class="eyebrow">OUR SERVICES</p>
+  <h2>Treatments</h2>
+  <div class="service">
+    <h3>Beauty Treatments</h3>
+    <p>Our beauty services and prices will be added soon.</p>
+  </div>
+  <div class="service">
+    <h3>Hair Care</h3>
+    <p>Professional hair care services. Details coming soon.</p>
+  </div>
+  <div class="service">
+    <h3>More Services</h3>
+    <p>Contact us to learn about our available treatments.</p>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <p class="eyebrow">WE WOULD LOVE TO SEE YOU</p>
+  <h2>Book Your Appointment</h2>
+  <p>Phone: <a href="tel:+251965389445">+251 965 389 445</a></p>
+  <p>Location: 22 የአብ ህንፃ</p>
+  <p>Opening hours: Every day, 8:00 AM – 8:00 PM</p>
+
+  <h3>Booking Form</h3>
+  <form onsubmit="book(event)">
+    <input id="name" placeholder="Your name" required>
+    <input id="phone" placeholder="Your phone number" required>
+    <input id="date" type="date" required>
+    <textarea id="service" placeholder="Which service would you like?" required></textarea>
+    <button type="submit">SEND BOOKING REQUEST</button>
+  </form>
+
+  <h3>Follow Us</h3>
+  <p><a href="https://www.tiktok.com/@yetem_beauty_salon22yeab" target="_blank">TikTok</a></p>
+  <p><a href="https://t.me/qualityhair" target="_blank">Telegram</a></p>
+</section>
+</main>
+
+<footer>
+  <p>© 2026 Yetem Beauty Salon</p>
+  <p>Beauty • Elegance • Confidence</p>
+</footer>
+
+<script>
+function book(event) {
+  event.preventDefault();
+  const name = document.getElementById('name').value;
+  const phone = document.getElementById('phone').value;
+  const date = document.getElementById('date').value;
+  const service = document.getElementById('service').value;
+  const message = `Hello Yetem Beauty Salon! I want to book an appointment.
+Name: ${name}
+Phone: ${phone}
+Date: ${date}
+Service: ${service}`;
+  window.open('https://wa.me/251965389445?text=' + encodeURIComponent(message), '_blank');
+}
+</script>
+
+</body>
+</html>
+
